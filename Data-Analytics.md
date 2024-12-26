@@ -1,0 +1,1 @@
+[PACE Strategy Document](https://docs.google.com/document/d/1XD3vFN-MAYb9j5SDWy8y0t3oCNNy7xXS6pMH1B4ztw4/template/preview?resourcekey=0-520DWzlIK2QzrGPEYMjcYA)
